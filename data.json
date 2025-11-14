@@ -1,0 +1,188 @@
+{
+  "heroes": {
+    "alucard": {
+      "looks": "/Heroes/Alucard.jpg",
+      "role": "Fighter / Assassin",
+      "lane": "Jungle"
+    },
+    "beatrix": {
+      "looks": "/Heroes/Beatrix.jpg",
+      "role": "Marksman",
+      "skins": [
+        "/Skins/Beatrix/Beatrix-Light-Seeker.jpg",
+        "/Skins/Beatrix/Beatrix-Sky-Force.jpg"
+      ],
+      "lane": "Gold Lane"
+    },
+    "benedetta": {
+      "looks": "/Heroes/Benedetta.jpg",
+      "role": "Assassin",
+      "lane": "EXP Lane"
+    },
+    "badang": {
+      "looks": "/Heroes/Badang.jpg",
+      "role": "Fighter",
+      "lane": "EXP Lane"
+    },
+    "balmond": {
+      "looks": "/Heroes/Balmond.jpg",
+      "role": "Fighter / Tank",
+      "lane": "Jungle"
+    },
+    "carmilla": {
+      "looks": "/Heroes/Carmilla.jpg",
+      "role": "Support / Mage",
+      "lane": "Gold Lane / Roam"
+    },
+    "cecilion": {
+      "looks": "/Heroes/Cecilion.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "clint": {
+      "looks": "/Heroes/Clint.jpg",
+      "role": "Marksman",
+      "lane": "Gold Lane"
+    },
+    "eudora": {
+      "looks": "/Heroes/Eudora.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "esmeralda": {
+      "looks": "/Heroes/Esmeralda.jpg",
+      "role": "Fighter / Mage",
+      "lane": "EXP Lane"
+    },
+    "freya": {
+      "looks": "/Heroes/Freya.jpg",
+      "role": "Fighter",
+      "lane": "EXP Lane"
+    },
+    "franco": {
+      "looks": "/Heroes/Franco.jpg",
+      "role": "Tank / Support",
+      "lane": "Gold Lane / Roam"
+    },
+    "gord": {
+      "looks": "/Heroes/Gord.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "granger": {
+      "looks": "/Heroes/Granger.jpg",
+      "role": "Marksman",
+      "lane": "Gold Lane"
+    },
+    "guinevere": {
+      "looks": "/Heroes/Guinevere.jpg",
+      "role": "Fighter / Mage",
+      "lane": "EXP Lane"
+    },
+    "hayabusa": {
+      "looks": "/Heroes/Hayabusa.jpg",
+      "role": "Assassin",
+      "lane": "Jungle"
+    },
+    "irithel": {
+      "looks": "/Heroes/Irithel.jpg",
+      "role": "Marksman / Fighter",
+      "lane": "Gold Lane"
+    },
+    "kagura": {
+      "looks": "/Heroes/Kagura.jpg",
+      "role": "Mage / Support",
+      "lane": "Mid Lane / Roam"
+    },
+    "khufra": {
+      "looks": "/Heroes/Khufra.jpg",
+      "role": "Tank / Fighter",
+      "lane": "Gold Lane / Roam"
+    },
+    "layla": {
+      "looks": "/Heroes/Layla.jpg",
+      "role": "Marksman",
+      "lane": "Gold Lane"
+    },
+    "lesley": {
+      "looks": "/Heroes/Lesley.jpg",
+      "role": "Marksman",
+      "lane": "Gold Lane"
+    },
+    "ling": {
+      "looks": "/Heroes/Ling.jpg",
+      "role": "Assassin",
+      "lane": "Jungle"
+    },
+    "luo yi": {
+      "looks": "/Heroes/Luo-yi.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "melissa": {
+      "looks": "/Heroes/Melissa.jpg",
+      "role": "Marksman / Mage",
+      "lane": "Gold Lane"
+    },
+    "nana": {
+      "looks": "/Heroes/Nana.jpg",
+      "role": "Support / Mage",
+      "lane": "Gold Lane / Roam"
+    },
+    "natalia": {
+      "looks": "/Heroes/Natalia.jpg",
+      "role": "Assassin",
+      "lane": "Jungle"
+    },
+    "roger": {
+      "looks": "/Heroes/Roger.jpg",
+      "role": "Fighter / Marksman",
+      "lane": "Gold Lane"
+    },
+    "ruby": {
+      "looks": "/Heroes/Ruby.jpg",
+      "role": "Fighter / Tank",
+      "lane": "EXP Lane"
+    },
+    "selena": {
+      "looks": "/Heroes/Selena.jpg",
+      "role": "Assassin / Mage",
+      "lane": "Mid Lane"
+    },
+    "saber": {
+      "looks": "/Heroes/Saber.jpg",
+      "role": "Assassin",
+      "lane": "Jungle"
+    },
+    "sun": {
+      "looks": "/Heroes/Sun.jpg",
+      "role": "Fighter",
+      "lane": "EXP Lane"
+    },
+    "tigreal": {
+      "looks": "/Heroes/Tigreal.jpg",
+      "role": "Tank / Support",
+      "lane": "Gold Lane / Roam"
+    },
+    "valentina": {
+      "looks": "/Heroes/Valentina.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "xavier": {
+      "looks": "/Heroes/Xavier.jpg",
+      "role": "Mage",
+      "lane": "Mid Lane"
+    },
+    "yi sun-shin": {
+      "looks": "/Heroes/Yi-sun-shin.jpg",
+      "role": "Marksman / Assassin",
+      "lane": "Gold Lane"
+    },
+    "yin": {
+      "looks": "/Heroes/Yin.jpg",
+      "role": "Fighter",
+      "lane": "EXP Lane"
+    }
+  }
+}
